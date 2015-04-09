@@ -13,7 +13,7 @@
 
 ### 終端機環境設定
 
-  - [iTerm2](#)
+  - [iTerm2 @ OSX](#)
   - [ZSH and oh-my-zsh](#)
 
 
