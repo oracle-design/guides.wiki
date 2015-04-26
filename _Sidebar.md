@@ -9,6 +9,10 @@
   1. [Sublime Text 3 的相關設定](https://github.com/oracle-design/guides/wiki/Sublime-Text-3-%E7%9A%84%E7%9B%B8%E9%97%9C%E8%A8%AD%E5%AE%9A)
   1. [Vim 的相關設定](https://github.com/oracle-design/guides/tree/master/vim)
 
+#### Git
+  1. [設定](#)
+  2. [專案進行方式](https://github.com/oracle-design/guides/wiki/Git-with-Github-%E9%96%8B%E7%99%BC%E6%B5%81%E7%A8%8B)
+
 # Rails 相關
 #### 建立開發環境
   1. [在 OSX 下建立 Rails 的開發環境](https://github.com/oracle-design/guides/wiki/%E5%9F%BA%E6%9C%AC%E7%92%B0%E5%A2%83%E5%AE%89%E8%A3%9D)
