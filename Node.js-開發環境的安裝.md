@@ -11,7 +11,7 @@ $ git clone git://github.com/creationix/nvm.git ~/.nvm
 然後把下面這兩行加到 .bash_profile 中（若使用 zsh 則是加到 .zshrc）
 
 ```sh
-export NVM_DIR="/Users/funnyq/.nvm"
+export NVM_DIR="/Users/<userName>/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm
 ```
 
