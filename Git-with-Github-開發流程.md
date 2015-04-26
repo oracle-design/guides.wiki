@@ -1,7 +1,7 @@
 在版本控制下設計程式的指南。
 
 維護一個 Repo
----- -----------
+---------------
 
 * 盡量不要把只能在自己的工作電腦上運作的檔案放入版本控制。
 * 在進行合併之後，請刪除本地與遠端的 feature branches。
@@ -12,7 +12,7 @@
 [pull request](#): https://help.github.com/articles/using-pull-requests/
 
 複製專案並準備開始進行開發 
----- -----------
+---------------
 
 使用 github 的 fork 功能將專案複製到自己的帳號下，並透過 git clone 複製到本地端開發。
 
@@ -27,7 +27,7 @@ git remote add upstream git@github.com:oracle-design/\<RepoName\>.git
 ````
 
 開發新功能
----- -----------
+---------------
 
 在本地端，從 master 開起一個新的 feature branch。
 
@@ -85,7 +85,7 @@ git commit
 [GitHub pull request](#): https://help.github.com/articles/using-pull-requests/
 
 Review Code
----- -------
+-----------
 
 團隊成員應該對 Pull request 進行 code review。並且注意自己的溝通是否合於規範，應盡力保持團隊氣氛良好、維持生產力，進行有效的溝通。
 
