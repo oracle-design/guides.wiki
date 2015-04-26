@@ -20,6 +20,13 @@
 - Rails Partial
 - SublimeRailsNav
 
+## 推薦使用字體
+
+[Input](http://input.fontbureau.com/)
+
+這也是一套為 Code 設計的字體，除了閱讀清楚之外，更可以依照自己的需求自訂字體表現的方式gr，可以到 [這個頁面](http://input.fontbureau.com/preview/) 來客製化自己習慣的字體，讓 code 的閱讀變得更舒服。
+
+
 ## 推薦設定
 
 ```json
