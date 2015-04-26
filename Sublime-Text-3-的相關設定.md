@@ -74,3 +74,12 @@
   "word_wrap": false
 }
 ```
+
+以上可依喜好來調整設定，但：
+
+- "tab_size": 2
+- "translate_tabs_to_spaces": true,
+- "trim_trailing_white_space_on_save": true
+- "ensure_newline_a_eof_on_save": true
+
+這幾項與 code style 有關必須統一設定。
