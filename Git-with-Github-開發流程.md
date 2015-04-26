@@ -7,9 +7,7 @@
 * 在進行合併之後，請刪除本地與遠端的 feature branches。
 * 建議在 feature branch 中進行開發。
 * 記得常常 rebase upstream，保持版本和 upstream 一致。
-* 用 [pull request](#) 來進行 code review。
-
-[pull request](#): https://help.github.com/articles/using-pull-requests/
+* 用 [pull request](https://help.github.com/articles/using-pull-requests/) 來進行 code review。
 
 複製專案並準備開始進行開發 
 ---------------
@@ -77,12 +75,10 @@ git commit
 `git push origin \<branch-name\>
 ```
 `
-開啟一個 [GitHub pull request](#)
+開啟一個 [GitHub pull request](https://help.github.com/articles/using-pull-requests/)
 
 到 Hipchat 通知相關人員 code review。
 
-[good commit message](#): http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
-[GitHub pull request](#): https://help.github.com/articles/using-pull-requests/
 
 Review Code
 -----------
