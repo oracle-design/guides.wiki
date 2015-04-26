@@ -13,7 +13,7 @@ $ vim /etc/shells
 # 然後存檔離開
 ```
 
-* 安裝 oh-my-zsh
+* 安裝 [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 
 ````
 $ curl -L http://install.ohmyz.sh | sh
