@@ -4,19 +4,18 @@
 
 ## 基本開發環境
 
-### 編輯器設定
-
-  - [SublimeText](#)
-  - [Vim](#)
-
 ### 終端機環境設定
 
   - [iTerm2 @ OSX](#)
   - [ZSH and oh-my-zsh](#)
 
+### 編輯器設定
+
+  - [SublimeText](#)
+  - [Vim](#)
+
+
 ## Rails 相關
-
-
 
 ### 如何建立開發環境
 
