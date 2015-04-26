@@ -10,6 +10,7 @@ $ brew install zsh
 $ vim /etc/shells
 
 # 在最後一行加入 "/usr/local/bin/zsh"
+# 然後存檔離開
 ```
 
 * 安裝 [oh-my-zsh][5]
