@@ -68,6 +68,7 @@ git commit
 
     refs #<ticket-number>
 ```
+（關於 Tag 與 summary 可參考[這裡](https://github.com/oracle-design/guides/wiki/Git-commit-message-%E7%9A%84%E5%AF%AB%E6%B3%95)。
 
 將這個 branch push 到自己的 repo。
 
