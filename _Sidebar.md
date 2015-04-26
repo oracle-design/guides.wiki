@@ -15,5 +15,5 @@
 
 # Rails 相關
 #### 建立開發環境
-  1. [在 OSX 下建立 Rails 的開發環境](https://github.com/oracle-design/guides/wiki/%E5%9F%BA%E6%9C%AC%E7%92%B0%E5%A2%83%E5%AE%89%E8%A3%9D)
+  1. [建立 Rails 的開發環境](https://github.com/oracle-design/guides/wiki/%E5%9F%BA%E6%9C%AC%E7%92%B0%E5%A2%83%E5%AE%89%E8%A3%9D)
   2. [Node.js 開發環境的安裝](https://github.com/oracle-design/guides/wiki/Node.js-%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83%E7%9A%84%E5%AE%89%E8%A3%9D)
