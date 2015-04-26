@@ -15,13 +15,13 @@
 使用 github 的 fork 功能將專案複製到自己的帳號下，並透過 git clone 複製到本地端開發。
 
 ```sh
-git clone git@github.com:\<YourName\>/\<RepoName\>.git
+git clone git@github.com:<YourName>/<RepoName>.git
 ```
 
 建立新的遠端 repo 命名為 upstream，指向公司原址專案位址。
 
 ```sh
-git remote add upstream git@github.com:oracle-design/\<RepoName\>.git
+git remote add upstream git@github.com:oracle-design/<RepoName>.git
 ```
 
 開發新功能
@@ -32,7 +32,7 @@ git remote add upstream git@github.com:oracle-design/\<RepoName\>.git
 ```sh
 git checkout master
 git pull
-git checkout -b \<branch-name\>
+git checkout -b <branch-name>
 ```
 
 在 branch-name 前加上你的識別作為前綴，例如 `FunnyQ-user_mention`。
@@ -66,13 +66,13 @@ git commit
     * more infomation about this commit
     * …
 
-    refs #\<ticket-number\>
+    refs #<ticket-number>
 ```
 
 將這個 branch push 到自己的 repo。
 
 ```sh
-git push origin \<branch-name\>
+git push origin <branch-name>
 ```
 
 開啟一個 [GitHub pull request](https://help.github.com/articles/using-pull-requests/)
