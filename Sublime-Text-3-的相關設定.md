@@ -77,9 +77,13 @@
 
 以上可依喜好來調整設定，但：
 
-- "tab_size": 2
-- "translate_tabs_to_spaces": true,
-- "trim_trailing_white_space_on_save": true
+- "tab_size": 2  
+TAB 為兩個空白寬度
+- "translate_tabs_to_spaces": true  
+將 TAB 轉換為空白
+- "trim_trailing_white_space_on_save": true  
+存檔時自動清除行末的空白字元
 - "ensure_newline_a_eof_on_save": true
+存檔時確保文件最後有一個空行
 
 這幾項與 code style 有關必須統一設定。
