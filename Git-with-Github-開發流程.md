@@ -14,53 +14,53 @@
 
 使用 github 的 fork 功能將專案複製到自己的帳號下，並透過 git clone 複製到本地端開發。
 
-```sh`
+```sh
 git clone git@github.com:\<YourName\>/\<RepoName\>.git
-````
+```
 
 建立新的遠端 repo 命名為 upstream，指向公司原址專案位址。
 
-```sh`
+```sh
 git remote add upstream git@github.com:oracle-design/\<RepoName\>.git
-````
+```
 
 開發新功能
 ---------------
 
 在本地端，從 master 開起一個新的 feature branch。
 
-```sh`
+```sh
 git checkout master
 git pull
 git checkout -b \<branch-name\>
-``` `
+```
 
 在 branch-name 前加上你的識別作為前綴，例如 `FunnyQ-user_mention`。
 
 常常透過 rebase 來合併 upstream 的變動。
 
-```sh`
+```sh
 git fetch upstream
 git rebase upstream/master
-````
+```
 
 解掉所有 conflicts。當功能完成並通過測試，將檔案加入 stage。
 
-```sh`
+```sh
 git add --all
-````
+```
 
 然後提交。
 
-```sh`
+```sh
 git status
 git commit
-````
+```
 
 提交 message 必須清楚明瞭，格式範例如下：
 
 ```sh
-`[Tag] writting commit message summary under 50 characters.
+[Tag] writting commit message summary under 50 characters.
 
 * more infomation about this commit
     * more infomation about this commit
@@ -68,13 +68,13 @@ git commit
 
     refs #\<ticket-number\>
 ```
-`
+
 將這個 branch push 到自己的 repo。
 
 ```sh
-`git push origin \<branch-name\>
+git push origin \<branch-name\>
 ```
-`
+
 開啟一個 [GitHub pull request](https://help.github.com/articles/using-pull-requests/)
 
 到 Hipchat 通知相關人員 code review。
