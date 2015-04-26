@@ -7,7 +7,7 @@
 
 #### 編輯器設定
   1. [Sublime Text 3 的相關設定](https://github.com/oracle-design/guides/wiki/Sublime-Text-3-%E7%9A%84%E7%9B%B8%E9%97%9C%E8%A8%AD%E5%AE%9A)
-  1. [Vim 的相關設定](https://github.com/oracle-design/guides/wiki/Vim-%E7%9A%84%E7%9B%B8%E9%97%9C%E8%A8%AD%E5%AE%9A)
+  1. [Vim 的相關設定](https://github.com/oracle-design/guides/tree/master/vim)
 
 # Rails 相關
 #### 建立開發環境
