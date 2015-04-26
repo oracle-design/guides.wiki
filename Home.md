@@ -23,7 +23,7 @@
 ### 終端機環境設定
 
   - [iTerm2 @ OSX](https://github.com/oracle-design/guides/wiki/%E5%9C%A8-OSX-%E4%BD%BF%E7%94%A8-iTerm2)
-  - [ZSH and oh-my-zsh](#)
+  - [ZSH and oh-my-zsh](https://github.com/oracle-design/guides/wiki/%E8%A8%AD%E5%AE%9A-ZSH-%E8%88%87-oh-my-zsh)
 
 ### 編輯器設定
 
