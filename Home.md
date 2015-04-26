@@ -28,7 +28,7 @@
 ### 編輯器設定
 
   - [SublimeText](#)
-  - [Vim](#)
+  - [Vim](https://github.com/oracle-design/guides/tree/master/vim)
 
 ### Git
 
