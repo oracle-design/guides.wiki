@@ -33,6 +33,7 @@
 ### Git
 
   - [設定](#)
+  - [Git commit message 格式參考](https://github.com/oracle-design/guides/wiki/Git-commit-message-的寫法)
   - [專案進行方式](https://github.com/oracle-design/guides/wiki/Git-with-Github-%E9%96%8B%E7%99%BC%E6%B5%81%E7%A8%8B)
 
 ### 溝通
@@ -45,4 +46,3 @@
 
   - [Rails 開發環境安裝](https://github.com/oracle-design/guides/wiki/%E5%9F%BA%E6%9C%AC%E7%92%B0%E5%A2%83%E5%AE%89%E8%A3%9D)
   - [Node.js 環境](https://github.com/oracle-design/guides/wiki/Node.js-%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83%E7%9A%84%E5%AE%89%E8%A3%9D)
-
