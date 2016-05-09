@@ -51,3 +51,4 @@
 
   - [用 Chef 建立 Production 伺服器環境](#)
   - [postgres 建立使用者](#)
+  - [nginx 允許 CORS](#)
