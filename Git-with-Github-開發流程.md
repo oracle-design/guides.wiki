@@ -86,6 +86,6 @@ Review Code
 
 團隊成員應該對 Pull request 進行 code review。並且注意自己的溝通是否合於規範，應盡力保持團隊氣氛良好、維持生產力，進行有效的溝通。
 
-可以透過 Github 的功能直接在特定的程式碼上進行留言與討論，或是在 Hipchat room 上團隊即時討論。
+可以透過 Github 的功能直接在特定的程式碼上進行留言與討論，或是在 Slack Channel 上團隊即時討論。
 
 當大家都覺得沒有問題，可以在 pull request 上留言表示已經可以 merge，然後正式 merge pull request。
